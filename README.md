@@ -8,7 +8,7 @@ begitu baterai penuh — lalu menyambung lagi saat tegangan turun. Modul
 TP4056 sendiri sudah membatasi tegangan akhir di 4,2 volt; relay di sini
 adalah pengaman lapis kedua yang dikendalikan ESP32.
 
-> 🎥 **Video demo (YouTube Shorts):** link menyusul setelah upload
+> 🎥 **Video demo (YouTube Shorts):** https://www.youtube.com/shorts/DoJ_Xvgyzk8
 
 ## Angka yang dipakai alat ini
 
